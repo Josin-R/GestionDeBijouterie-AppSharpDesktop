@@ -1,0 +1,46 @@
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\GestionDeBijouterie.exe.config
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\GestionDeBijouterie.exe
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\GestionDeBijouterie.pdb
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.csprojResolveAssemblyReference.cache
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Properties.Resources.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.csproj.GenerateResource.Cache
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.exe
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.pdb
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Menu.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Client.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Login.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_CompteOublie.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Client.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Produit.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Parametre.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Fournisseur.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Statistique.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Vente.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Fournisseur.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Parametre.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Produit.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Detail_Vente.resources
+D:\Exercices\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\itextsharp.xml
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\GestionDeBijouterie.exe.config
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.exe
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.pdb
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\GestionDeBijouterie.exe
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\GestionDeBijouterie.pdb
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\bin\Debug\itextsharp.xml
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.csprojResolveAssemblyReference.cache
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Client.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Fournisseur.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Parametre.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Ajout_Modif_Produit.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_CompteOublie.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Detail_Vente.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Login.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.FRML_Menu.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Client.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Fournisseur.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Parametre.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Produit.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Statistique.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Formulaire.UC_Vente.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.Properties.Resources.resources
+D:\Projet L2\GestionDeBijouterie\GestionDeBijouterie\obj\Debug\GestionDeBijouterie.csproj.GenerateResource.Cache
